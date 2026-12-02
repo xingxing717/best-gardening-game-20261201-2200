@@ -1,3 +1,7 @@
+[![competition](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/xingxing717/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/xingxing717/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+
 # SUNLOOM GARDEN — one spring, twelve beds
 
 An original gardening game built for [make.fun/bounty/best-gardening-game-20261201-2200](https://make.fun/bounty/best-gardening-game-20261201-2200).
